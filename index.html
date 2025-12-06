@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Shopping India Mobile,</title>
+    <link rel="icon" type="image/png"
+        href="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/logo_lite-cbb357.png">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+</head>
+
+<body class="bg-gray-100">
+    <!-- Header section -->
+    <header class="sticky top-0 z-50 w-full px-4 py-2 bg-white shadow-sm sm:px-6 md:px-8 lg:px-10">
+
+        <nav class="flex items-center justify-between gap-4 sm:gap-6 md:gap-8 lg:gap-10">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/fkheaderlogo_exploreplus-44005d.svg"
+                    alt="logo" class="h-8 sm:h-9">
+            </div>
+
+            <!-- Search Input Box - Hidden on mobile, visible from sm -->
+            <div class="relative flex-grow hidden max-w-sm sm:block md:max-w-md lg:max-w-2xl">
+                <i
+                    class="absolute text-sm text-gray-500 transform -translate-y-1/2 fa-solid fa-magnifying-glass top-1/2 left-3"></i>
+                <input type="text" placeholder="Search for Products, Brands and More"
+                    class="w-full pr-3 text-sm rounded-md outline-none h-9 sm:h-10 pl-9 bg-blue-50 sm:text-base">
+            </div>
+
+            <!-- Navigation Links - Hidden on mobile, visible from md -->
+            <div class="hidden md:block">
+                <ul class="flex items-center justify-center gap-4 lg:gap-8">
+                    <!-- Login Button -->
+                    <li class="text-sm md:text-base lg:text-lg">
+                        <a href="#"
+                            class="flex items-center gap-1 text-gray-700 transition md:gap-2 hover:text-blue-600">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/profile-52e0dc.svg"
+                                alt="login" class="h-7 w-7">
+                            <span class="hidden lg:inline">Login</span>
+                            <i class="hidden text-xs fa-solid fa-angle-down lg:inline"></i>
+                        </a>
+                    </li>
+
+                    <!-- Cart -->
+                    <li class="text-sm md:text-base lg:text-lg">
+                        <a href="#"
+                            class="flex items-center gap-1 text-gray-700 transition md:gap-2 hover:text-blue-600">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_cart-eed150.svg"
+                                alt="cart" class="w-5 h-5">
+                            <span class="hidden lg:inline">Cart</span>
+                        </a>
+                    </li>
+
+                    <!-- Become a Seller -->
+                    <li class="text-sm md:text-base lg:text-lg">
+                        <a href="#"
+                            class="flex items-center gap-1 text-gray-700 transition md:gap-2 hover:text-blue-600">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/Store-9eeae2.svg"
+                                alt="seller" class="w-5 h-5">
+                            <span class="hidden lg:inline">Become a Seller</span>
+                        </a>
+                    </li>
+
+                    <!-- Three Dots Menu Icon -->
+                    <div>
+                        <a href="#">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/header_3verticalDots-ea7819.svg"
+                                alt="three dots menu">
+                        </a>
+                    </div>
+                </ul>
+            </div>
+
+            <!-- Mobile Menu Icon (visible on small screens only) -->
+            <div class="md:hidden">
+                <a href="#" class="text-2xl text-gray-700 transition hover:text-blue-600">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+
+            <!-- Tablet Menu Icon (visible on md screens only, hidden on mobile & large screens) -->
+            <div class="hidden md:block lg:hidden">
+                <a href="#" class="text-xl text-gray-700 transition hover:text-blue-600">
+                    <i class="fa-solid fa-ellipsis-vertical"></i>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Category section -->
+    <section id="categories" class="mx-4 my-2 bg-white shadow-sm h-44">
+        <div class="px-4 sm:px-6 md:px-8 lg:px-10">
+            <!-- Swiper Container -->
+            <div class="swiper categoriesSwiper">
+                <div class="swiper-wrapper">
+                    <!-- 5 min delivery -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/e00302d428f5c7be.png?q=100"
+                                    alt="Minutes" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Minutes</h4>
+                            <br>
+                        </div>
+                    </div>
+
+                    <!-- Mobiles & Tablets -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/5f2ee7f883cdb774.png?q=100"
+                                    alt="Mobiles" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Mobiles & Tablets</h4>
+                        </div>
+                    </div>
+
+                    <!-- Fashion -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/ff559cb9d803d424.png?q=100"
+                                    alt="Fashion" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Fashion</h4>
+                            <br>
+                        </div>
+                    </div>
+
+                    <!-- Electronics -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/af646c36d74c4be9.png?q=100"
+                                    alt="Electronics" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Electronics</h4>
+                            <br>
+                        </div>
+                    </div>
+
+                    <!-- Home & Furniture -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/1788f177649e6991.png?q=100"
+                                    alt="Home" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Home & Furniture</h4>
+                        </div>
+                    </div>
+
+                    <!-- TVs & Appliances -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/e90944802d996756.jpg?q=100"
+                                    alt="TVs" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                TVs & Appliances</h4>
+                        </div>
+                    </div>
+
+                    <!-- Flight Bookings -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/3c647c2e0d937dc5.png?q=100"
+                                    alt="Flights" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Flight Bookings</h4>
+                            <br>
+                        </div>
+                    </div>
+
+                    <!-- Beauty, Food -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/b3020c99672953b9.png?q=100"
+                                    alt="Beauty" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Beauty, Food..</h4>
+                            <br>
+                        </div>
+                    </div>
+
+                    <!-- Grocery -->
+                    <div class="swiper-slide">
+                        <div class="flex flex-col items-center justify-center p-3 space-y-2 rounded-lg cursor-pointer">
+                            <div class="p-4 rounded-full bg-blue-50">
+                                <img src="https://rukminim2.flixcart.com/fk-p-flap/64/64/image/e730a834ad950bae.png?q=100"
+                                    alt="Grocery" class="object-contain h-14 w-14">
+                            </div>
+                            <h4
+                                class="text-xs font-semibold text-center text-gray-800 sm:text-sm md:text-base line-clamp-2">
+                                Grocery</h4>
+                            <br>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- big Swiper 2 -->
+    <div id="section"
+        class="flex items-center justify-center h-48 mx-4 overflow-hidden bg-white shadow-sm sm:h-56 md:h-64 lg:h-52">
+        <div class="relative flex items-center justify-center w-full h-full bg-white mySlider">
+            <!-- Swiper -->
+            <div class="w-full h-full myWrapper sm:h-44 md:h-48 lg:h-64 swiper" data-swiper-effect="fade">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/b1317a13ec02a499.jpg?q=60"
+                            class="object-cover w-full h-full">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/66faf3950cda0b7a.png?q=60"
+                            class="object-cover w-full h-full">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/1338bd4fc60390d8.jpg?q=60"
+                            class="object-cover w-full h-full">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/1f9c9ad24c2bc37b.jpg?q=60"
+                            class="object-cover w-full h-full">
+                    </div>
+
+                    <div class="swiper-slide">
+                        <img src="https://rukminim2.flixcart.com/fk-p-flap/3240/540/image/74f0ad81e44e6e6f.jpg?q=60"
+                            class="object-cover w-full h-full">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Prev -->
+            <div
+                class="myPrev absolute left-0 sm:left-0 md:left-0 lg:left-[0px] top-1/2 -translate-y-1/2 w-10 sm:w-11 md:w-12 h-20 sm:h-22 md:h-24 rounded-r-md bg-white hover:bg-gray-100 flex items-center justify-center cursor-pointer shadow-lg z-10 transition-colors duration-200">
+                <svg class="w-4 h-4 text-gray-800 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                </svg>
+            </div>
+
+            <!-- Next -->
+            <div
+                class="myNext absolute right-0 sm:right-0 md:right-0 lg:right-[0px] top-1/2 -translate-y-1/2 w-10 sm:w-11 md:w-12 h-20 sm:h-22 md:h-24 rounded-l-md bg-white hover:bg-gray-100 flex items-center justify-center cursor-pointer shadow-lg z-10 transition-colors duration-200">
+                <svg class="w-4 h-4 text-gray-800 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- Top Deals -->
+    <div class="mx-4 my-2 overflow-hidden bg-white rounded-t-lg shadow-sm">
+        <!-- Header -->
+        <div class="px-4 py-6 border-b border-gray-200 sm:px-6 md:px-8 lg:px-10 text-start">
+            <h4 class="text-xl font-semibold tracking-wide text-gray-900 sm:text-2xl">Top Deals</h4>
+        </div>
+
+        <!-- Swiper Slider -->
+        <div class="px-4 py-4 my-4 swiper sm:px-6 md:px-8 lg:px-10 mySwiper">
+            <div class="swiper-wrapper">
+                <!-- Deal 1: Projector -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim1.flixcart.com/image/220/220/xif0q/projector/4/x/3/atom-3x-native-fhd-1080p-4k-support-13-0-android-projector-300-original-imahbxepqgqurfh7.jpeg?q=60"
+                                alt="Projector" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">Projector</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹6990</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 2: Speaker -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim1.flixcart.com/image/220/220/kcf4lu80/speaker/mobile-tablet-speaker/h/u/f/srs-xb23-sony-original-imaftk66vjxp86h5.jpeg?q=60"
+                                alt="Speaker" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">Mobile
+                                Speakers</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹499*</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 3: Monitor -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim1.flixcart.com/image/220/220/xif0q/monitor/c/n/8/-original-imahf4rbgwtzquxh.jpeg?q=60"
+                                alt="Monitor" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">Monitors</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹1499</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 4: Smartwatch -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim1.flixcart.com/image/220/220/xif0q/smartwatch/5/v/s/-original-imagxrhetgfuebnn.jpeg?q=60"
+                                alt="Smartwatch" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">Smartwatch</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹299</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 5: Headphones -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim1.flixcart.com/image/220/220/l58iaa80/headphone/k/z/m/nord-buds-ce-oneplus-original-imagfyk4hyvgg6ze.jpeg?q=60"
+                                alt="Headphones" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">Headphones</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹1299</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deal 6: kids camera -->
+                <div class="swiper-slide">
+                    <div class="flex flex-col items-center justify-start h-full cursor-pointer">
+                        <div
+                            class="flex items-center justify-center w-24 h-24 p-2 overflow-hidden transition-transform duration-300 ease-in-out sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-xl hover:scale-105">
+                            <img src="https://rukminim2.flixcart.com/image/120/120/xif0q/camera/s/o/y/na-digital-kids-camera-20mp-1080p-32gb-card-supported-mini-original-imagy2znwq4uy4z8.jpeg?q=80"
+                                alt="Headphones" class="object-contain w-full h-full">
+                        </div>
+                        <div class="flex flex-col justify-center items-center space-y-0.5 mt-4 text-center">
+                            <span class="text-sm font-medium text-gray-700 sm:text-base line-clamp-2">kids camera</span>
+                            <span class="text-base font-semibold text-black sm:text-lg">From ₹2299</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Shop for projectors -->
+    <div class="mx-4 my-2">
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+
+            <!-- Left Section -->
+            <div class="p-6 bg-white shadow-sm">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-2xl font-semibold">Shop for projectors</h4>
+                    <span class="flex items-center justify-center bg-blue-600 rounded-full w-7 h-7">
+                        <i class="text-sm text-white fa fa-angle-right"></i>
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6">
+                            <img src="https://rukminim1.flixcart.com/image/180/180/xif0q/projector/e/e/8/hy320-mini-4k-support-native-hd-android-11-wifi-6-bt-5-0-original-imahhv3yhy8zyhcb.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24">
+
+                            <p class="mt-2 text-black">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 60% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 2 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 font-bold text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 font-bold text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Right Section -->
+            <div class="col-span-1 p-4 bg-white shadow-sm">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-2xl font-semibold">Fashion's Top Deals</h4>
+                    <span class="flex items-center justify-center bg-blue-600 rounded-full w-7 h-7">
+                        <i class="text-sm text-white fa fa-angle-right"></i>
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/v/e/j/-original-imaheyc22hkvnmx7.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 70% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 2 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- last col-3  -->
+            <div>
+                <div class="object-cover h-full">
+                    <img src="https://rukminim1.flixcart.com/www/1070/750/promos/26/09/2023/ed27f892-1bc6-462f-805b-953f5add4f6a.jpg?q=80"
+                        alt="" class="h-full">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+    <!-- Shop for projectors -->
+    <div class="mx-4 my-2">
+        <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+
+            <!-- Left Section -->
+            <div class="p-6 bg-white shadow-sm">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-2xl font-semibold">Shop for projectors</h4>
+                    <span class="flex items-center justify-center bg-blue-600 rounded-full w-7 h-7">
+                        <i class="text-sm text-white fa fa-angle-right"></i>
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6">
+                            <img src="https://rukminim1.flixcart.com/image/180/180/xif0q/projector/e/e/8/hy320-mini-4k-support-native-hd-android-11-wifi-6-bt-5-0-original-imahhv3yhy8zyhcb.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24">
+
+                            <p class="mt-2 text-black">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 60% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 2 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 font-bold text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/180/180/xif0q/watch/a/y/6/1-2212-rls-boys-girls-original-imahhp2yzpa7gvxy.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 font-bold text-black">Most Loved</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                </ul>
+            </div>
+
+            <!-- Right Section -->
+            <div class="col-span-1 p-4 bg-white shadow-sm">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-2xl font-semibold">Fashion's Top Deals</h4>
+                    <span class="flex items-center justify-center bg-blue-600 rounded-full w-7 h-7">
+                        <i class="text-sm text-white fa fa-angle-right"></i>
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/v/e/j/-original-imaheyc22hkvnmx7.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 70% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 2 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- last col-3  -->
+            <div class="col-span-1 p-4 bg-white shadow-sm">
+                <div class="flex items-center justify-between">
+                    <h4 class="text-2xl font-semibold">Fashion's Top Deals</h4>
+                    <span class="flex items-center justify-center bg-blue-600 rounded-full w-7 h-7">
+                        <i class="text-sm text-white fa fa-angle-right"></i>
+                    </span>
+                </div>
+
+                <ul class="grid grid-cols-2 gap-4">
+                    <!-- Card 1 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/shoe/v/e/j/-original-imaheyc22hkvnmx7.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 70% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 2 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 3 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                    <!-- Card 4 -->
+                    <li class="col-span-1 my-4 border border-gray-300 rounded-sm">
+                        <div class="flex flex-col items-center justify-center my-6 ">
+                            <img src="https://rukminim2.flixcart.com/image/210/210/xif0q/slipper-flip-flop/g/e/c/9-375bg-375bk-375gr-375gry-footup-beige-black-green-grey-original-imahgrtguyzgnh2d.jpeg?q=80"
+                                alt="" class="object-contain w-24 h-24 ">
+
+                            <p class="mt-2 text-gray-700">Top Rated</p>
+                            <h6 class="text-lg font-semibold text-green-900">Min. 90% Off</h6>
+                        </div>
+                    </li>
+
+                </ul>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- footer section  -->
+    <footer class="bg-slate-900">
+        <!-- grid -->
+        <div class="grid grid-cols-1 gap-10 mx-4 sm:grid-cols-2 sm:mx-12">
+            <!-- left col -->
+            <div class="grid grid-cols-1 gap-5 pl-0 my-10 sm:grid-cols-4 sm:pl-6">
+                <!-- col1 -->
+                <div class="">
+                    <div class="text-[14px] font-[400] text-gray-400 my-1">ABOUT</div>
+                    <div class="flex flex-col -space-y-0.5">
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Contact Us</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">About Us</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Careers</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Flipkart Stories</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Press</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Corporate
+                            Information</a>
+                    </div>
+                </div>
+
+                <!-- col2 -->
+                <div class="">
+                    <div class="text-[14px] font-[400] text-gray-400 my-1">GROUP COMPANIES</div>
+                    <div class="flex flex-col -space-y-0.5">
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Myntra</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Cleartrip</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Shopsy</a>
+                    </div>
+                </div>
+
+                <!-- col3 -->
+                <div class="">
+                    <div class="text-[14px] font-[400] text-gray-400 my-1">HELP</div>
+                    <div class="flex flex-col -space-y-0.5">
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Payments</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Shipping</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Cancellation &
+                            Returns</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- col4 -->
+                <div class="">
+                    <div class="text-[14px] font-[400] text-gray-400 my-1">CONSUMER POLICY</div>
+                    <div class="flex flex-col -space-y-0.5">
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Cancellation &
+                            Returns</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Terms Of Use</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Security</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Privacy</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Sitemap</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">Grievance
+                            Redressal</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">EPR Compliance</a>
+                        <a href="" class="text-[14px] text-gray-100 font-semibold hover:underline">FSSAI Food Safety
+                            Connect App</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- right col -->
+            <div
+                class="grid grid-cols-1 gap-6 pl-0 my-10 border-l-0 border-gray-500 sm:grid-cols-2 sm:gap-10 sm:pl-6 sm:border-l-2">
+                <!-- col 1 -->
+                <div class="flex flex-col space-y-2 tracking-wide">
+                    <!-- Mail Section -->
+                    <div class="text-[14px] font-[400] text-gray-400">Mail Us:</div>
+                    <div class="text-[14px] text-gray-100 font-semibold leading-5">
+                        <p>Flipkart Internet Private Limited,</p>
+                        <p>Buildings Alyssa, Begonia & Clove Embassy Tech Village,</p>
+                        <p>Outer Ring Road, Devarabeesanahalli Village,</p>
+                        <p>Bengaluru, 560103,</p>
+                        <p>Karnataka, India</p>
+                    </div>
+
+                    <!-- Social Section -->
+                    <div class="text-[14px] font-[400] text-gray-400 mt-4">Social:</div>
+                    <div class="flex justify-center mt-1 space-x-3 sm:justify-start">
+                        <a href="https://www.facebook.com/flipkart" aria-label="Facebook" class="hover:opacity-80">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjUiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNSAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTEyLjkzMzEgMjFDMTcuOTAzNyAyMSAyMS45MzMxIDE2Ljk3MDYgMjEuOTMzMSAxMkMyMS45MzMxIDcuMDI5NDQgMTcuOTAzNyAzIDEyLjkzMzEgM0M3Ljk2MjU0IDMgMy45MzMxMSA3LjAyOTQ0IDMuOTMzMTEgMTJDMy45MzMxMSAxNi45NzA2IDcuOTYyNTQgMjEgMTIuOTMzMSAyMVoiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KPHBhdGggZD0iTTE2LjY4MzEgOC4yNUgxNS4xODMxQzE0LjU4NjQgOC4yNSAxNC4wMTQxIDguNDg3MDUgMTMuNTkyMSA4LjkwOTAxQzEzLjE3MDIgOS4zMzA5NyAxMi45MzMxIDkuOTAzMjYgMTIuOTMzMSAxMC41VjIxIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CjxwYXRoIGQ9Ik05LjkzMzExIDEzLjVIMTUuOTMzMSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgo8L3N2Zz4K"
+                                alt="Facebook" class="w-6 h-6">
+                        </a>
+                        <a href="https://www.twitter.com/flipkart" aria-label="Twitter" class="hover:opacity-80">
+                            <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGcgY2xpcC1wYXRoPSJ1cmwoI2NsaXAwXzE4M18yMCkiPgo8cGF0aCBkPSJNMTMuNTQzNiAxMC42MTc5TDIwLjA5NzEgM0gxOC41NDQxTDEyLjg1MzcgOS42MTQ0OEw4LjMwODg3IDNIMy4wNjY4OUw5LjkzOTY0IDEzLjAwMjNMMy4wNjY4OSAyMC45OTA4SDQuNjE5OTRMMTAuNjI5MSAxNC4wMDU2TDE1LjQyODggMjAuOTkwOEgyMC42NzA4TDEzLjU0MzIgMTAuNjE3OUgxMy41NDM2Wk0xMS40MTY1IDEzLjA5MDRMMTAuNzIwMiAxMi4wOTQ0TDUuMTc5NTMgNC4xNjkxMUg3LjU2NDkxTDEyLjAzNjMgMTAuNTY1MUwxMi43MzI2IDExLjU2MTFMMTguNTQ0OCAxOS44NzQ4SDE2LjE1OTVMMTEuNDE2NSAxMy4wOTA4VjEzLjA5MDRaIiBmaWxsPSJ3aGl0ZSIvPgo8L2c+CjxkZWZzPgo8Y2xpcFBhdGggaWQ9ImNsaXAwXzE4M18yMCI+CjxyZWN0IHg9IjMuMDY2ODkiIHk9IjMiIHdpZHRoPSIxNy42MDM5IiBoZWlnaHQ9IjE4IiByeD0iMC4yIiBmaWxsPSJ3aGl0ZSIvPgo8L2NsaXBQYXRoPgo8L2RlZnM+Cjwvc3ZnPgo="
+                                alt="Twitter" class="w-6 h-6">
+                        </a>
+                        <a href="https://www.youtube.com/flipkart" aria-label="YouTube" class="hover:opacity-80">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/YoutubeLogo-8425c4.svg"
+                                alt="YouTube" class="w-6 h-6">
+                        </a>
+                        <a href="https://www.instagram.com/flipkart" aria-label="Instagram" class="hover:opacity-80">
+                            <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/InstagramLogo-43f906.svg"
+                                alt="Instagram" class="w-5 h-5">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- col 2 -->
+                <div class="flex flex-col space-y-2 tracking-wide">
+                    <!-- Heading -->
+                    <div class="text-[14px] font-[400] text-gray-400">Registered Office Address:</div>
+
+                    <!-- Address Content -->
+                    <div class="text-[14px] text-gray-100 font-semibold leading-5">
+                        <p>Flipkart Internet Private Limited,</p>
+                        <p>Buildings Alyssa, Begonia & Clove Embassy Tech Village,</p>
+                        <p>Outer Ring Road, Devarabeesanahalli Village,</p>
+                        <p>Bengaluru, 560103,</p>
+                        <p>Karnataka, India</p>
+                        <p>CIN: U51109KA2012PTC066107</p>
+                        <p>Telephone:
+                            <a href="tel:044-45614700" class="text-blue-600 hover:underline">044-45614700</a> /
+                            <a href="tel:044-67415800" class="text-blue-600 hover:underline">044-67415800</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div
+            class="flex flex-col items-center justify-around gap-6 py-4 text-sm text-gray-700 border-t-2 border-gray-500 md:flex-row md:gap-10 md:py-4">
+            <!-- Links -->
+            <div class="flex flex-wrap justify-center gap-4 md:gap-16">
+                <a href="https://seller.flipkart.com/?utm_source=fkwebsite&utm_medium=websitedirect"
+                    class="flex items-center gap-1 hover:underline">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/sell-image-9de8ef.svg"
+                        alt="Become a Seller" width="16" height="16">
+                    <span>Become a Seller</span>
+                </a>
+                <a href="https://brands.flipkart.com" class="flex items-center gap-1 hover:underline">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/advertise-image-866c0b.svg"
+                        alt="Advertise" width="16" height="16">
+                    <span>Advertise</span>
+                </a>
+                <a href="/the-gift-card-store?otracker=footer_navlinks" class="flex items-center gap-1 hover:underline">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/gift-cards-image-d7ff24.svg"
+                        alt="Gift Cards" width="16" height="16">
+                    <span>Gift Cards</span>
+                </a>
+                <a href="/helpcentre?otracker=footer_navlinks" class="flex items-center gap-1 hover:underline">
+                    <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/help-centre-image-c4ace8.svg"
+                        alt="Help Center" width="16" height="16">
+                    <span>Help Center</span>
+                </a>
+            </div>
+
+            <!-- Copyright -->
+            <div class="text-xs text-gray-500">
+                © 2007-2025 <span class="font-semibold">Flipkart.com</span>
+            </div>
+
+            <!-- Payment methods -->
+            <div>
+                <img src="https://static-assets-web.flixcart.com/batman-returns/batman-returns/p/images/payment-method-c454fb.svg"
+                    alt="Payment methods">
+            </div>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Categories Swiper with enhanced breakpoints for better mobile experience
+            const categoriesSwiper = new Swiper('.categoriesSwiper', {
+                slidesPerView: 2, // Default for very small screens
+                spaceBetween: 8,
+                loop: true,
+                speed: 400,
+                grabCursor: true,
+                navigation: {
+                    // nextEl: '.swiper-button-next',
+                    // prevEl: '.swiper-button-prev',
+                },
+                breakpoints: {
+                    320: {
+                        slidesPerView: 2.5,
+                        spaceBetween: 10,
+                    },
+                    480: {
+                        slidesPerView: 3,
+                        spaceBetween: 12,
+                    },
+                    640: {
+                        slidesPerView: 3.5,
+                        spaceBetween: 14,
+                    },
+                    768: {
+                        slidesPerView: 4,
+                        spaceBetween: 16,
+                    },
+                    1024: {
+                        slidesPerView: 5,
+                        spaceBetween: 16,
+                    },
+                    1280: {
+                        slidesPerView: 9,
+                        spaceBetween: 18,
+                    },
+                    1536: {
+                        slidesPerView: 9,
+                        spaceBetween: 20,
+                    },
+                }
+            });
+
+            // Big Slider Swiper
+            const bigSwiper = new Swiper('.myWrapper', {
+                effect: 'smoth',
+                fadeEffect: {
+                    crossFade: true
+                },
+                loop: true,
+                navigation: {
+                    nextEl: '.myNext',
+                    prevEl: '.myPrev',
+                },
+                autoplay: {
+                    delay: 3000,
+                    disableOnInteraction: false,
+                },
+                speed: 500,
+            });
+        });
+
+
+    </script>
+    <!-- Swiper Initialization Script (place this before closing </body> or after the swiper div) -->
+    <script>
+        var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 2,
+            spaceBetween: 20,
+            loop: true,
+            autoplay: {
+                delay: 900,
+                disableOnInteraction: false,
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 3,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 4,
+                    spaceBetween: 20,
+                },
+                1024: {
+                    slidesPerView: 5,
+                    spaceBetween: 20,
+                },
+            },
+        });
+    </script>
+</body>
+
+</html>
